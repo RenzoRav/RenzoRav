@@ -1,1 +1,16 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=050505&fontColor=8B949E&fontSize=28&fontAlignY=50&text=look+deeper.&animation=fadeIn" />  <div align="center">  <br>  <code>0x00000000</code>  <br><br>  <h2>Software Developer</h2>  <sub>reverse engineering</sub>  <br><br><br>  <img src="https://skillicons.dev/icons?i=java,c,cpp,spring,postgres,vue&theme=dark" />  <br><br><br>  <pre> mov     rax, understanding call    analyze call    rebuild </pre>  <br><br>  <sub>0xFFFFFFFF</sub>  <br><br>  </div>  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=30363D" />
+<div align="center">
+
+  <h2>Software Developer</h2>
+
+  <p>I write software and occasionally take it apart.</p>
+
+  <br>
+
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,rust,spring&theme=dark" height="42" />
+  <img src="https://skillicons.dev/icons?i=postgres,vue,docker,git&theme=dark" height="42" />
+
+  <br><br>
+
+  <sub>Reverse engineering</sub>
+
+</div>
