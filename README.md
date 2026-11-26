@@ -6,7 +6,7 @@
 
   <br>
 
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,rust,spring&theme=dark" height="42" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,rust,spring&theme=dark" height="42" />
   <img src="https://skillicons.dev/icons?i=postgres,vue,docker,git&theme=dark" height="42" />
 
   <br><br>
