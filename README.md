@@ -11,6 +11,4 @@
 
   <br><br>
 
-  <sub>Reverse engineering</sub>
-
 </div>
